@@ -1,12 +1,10 @@
-import { unlock, restore, persist, lock, readAsset } from './vault.js'
-import { scanPanel } from './reader.js'
-import { openPaper } from './paper.js'
+import { loadBank, restore, persist, readAsset } from './store.js'
+import { scanPanel } from './reader.js?v=3'
+import { openPaper } from './paper.js?v=3'
 
 const $ = id => document.getElementById(id)
 const app = $('app')
 let bank, docs, papers, state, timer, dispose, saveFailed=false
-let entry = location.hash.startsWith('#unlock=') ? location.hash.slice(8) : ''
-if (entry) history.replaceState(null, '', location.pathname)
 if (window.top !== window.self) {
   document.body.replaceChildren('请在新标签页中直接打开题库')
   throw Error('Open in a top-level browsing context')
@@ -64,42 +62,24 @@ function normalize(input) {
   return s
 }
 
-async function start(code) {
-  $('error').textContent=''
-  $('enter').disabled=true
-  $('enter').textContent='正在解锁…'
+async function start() {
   try {
-    bank=await unlock(code)
-    docs = Object.fromEntries(bank.docs.map(d=>[d.id,d]))
-    papers = Object.fromEntries(bank.papers.map(p=>[p.id,p]))
-    try { state=normalize(await restore()) }
+    bank=await loadBank()
+    docs=Object.fromEntries(bank.docs.map(d=>[d.id,d]))
+    papers=Object.fromEntries(bank.papers.map(p=>[p.id,p]))
+    try { state=normalize(restore()) }
     catch { state=normalize({});saveFailed=true;notify('无法读取已有记录。为保留原记录，已暂停自动保存，请先导出进度。') }
-    $('gate').hidden=true
-    document.querySelector('header').hidden=false
-    app.hidden=false
     document.body.classList.toggle('dark',state.dark)
     window.addEventListener('hashchange',route)
     route()
-  } catch(err) {
-    $('error').textContent=err.name==='OperationError'?'访问码不正确，请重新输入。':err.name==='TypeError'?'连接失败，请检查网络后重试。':err.message
-    $('enter').disabled=false
-    $('enter').textContent='进入题库 →'
+    document.querySelector('header').hidden=false
+  } catch {
+    app.replaceChildren(sub('题库暂时无法加载，请检查网络连接。','empty'),btn('重新加载',()=>location.reload(),'primary'))
   }
-}
-$('login').onsubmit=event=>{
-  event.preventDefault()
-  const code=$('code').value
-  $('code').value=''
-  start(code)
-}
-$('reveal').onclick=()=>{
-  const visible=$('code').type==='text'
-  $('code').type=visible?'password':'text'
-  $('reveal').textContent=visible?'显示':'隐藏'
 }
 for(const id of ['home','docs','saved','wrong','progress']) $(id).onclick=()=>go(id)
 $('theme').onclick=()=>{state.dark=document.body.classList.toggle('dark');save()}
-$('lock').onclick=()=>{app.hidden=true;lock()}
+
 
 function download(blob,name) {
   const href=URL.createObjectURL(blob)
@@ -111,7 +91,7 @@ function download(blob,name) {
 }
 function original(d) {
   const button=btn('下载原件',async()=>{
-    button.disabled=true;button.textContent='解密中…'
+    button.disabled=true;button.textContent='下载中…'
     try {
       const file=await readAsset(d.file)
       const digest = new Uint8Array(await crypto.subtle.digest('SHA-256',await file.arrayBuffer()))
@@ -170,7 +150,7 @@ function library() {
   }
   search.oninput=render
   app.append(e('div',{class:'toolbar'},e('h1',{},'资料库'),search),
-    e('div',{class:'note'},'全部 48 份原件均已保留，其中 44 份支持逐页阅读。文件仅限个人学习，请勿转发或上传到公共空间。'),list)
+    e('div',{class:'note'},'全部 48 份原件均已保留，其中 44 份支持逐页阅读。资料版权归原权利人所有，请尊重原件中的使用说明。'),list)
   render()
 }
 
@@ -228,7 +208,7 @@ function progress() {
     btn('导出记录',()=>download(new Blob([JSON.stringify(state,null,2)],{type:'application/json'}),'whu-study-progress.json'),'primary'),
     btn('导入记录',importState)),
     e('div',{class:'stats'},...[[records.length,'已作答'],[correct+' / '+graded.length,'答对 / 可核对'],[Object.keys(state.wrong).length,'错题'],[Object.keys(state.favs).length,'收藏']].map(([v,t])=>e('div',{class:'panel'},e('b',{},v),sub(t)))),
-    sub(saveFailed?accessError:'进度加密保存在当前浏览器，不会自动跨设备同步。换设备前请导出记录。导出文件含作答和笔记，不含题库或访问码，请自行保管。','note'))
+    sub(saveFailed?accessError:'进度仅保存在当前浏览器，不会自动跨设备同步。换设备前请导出记录。导出文件含作答和笔记，不含原卷，请自行保管。','note'))
   const list=e('div',{class:'doclist'})
   for (const p of bank.papers.filter(p=>state.last[p.id]||answered(p))) {
     list.append(e('div',{class:'docrow'},e('div',{},e('strong',{},p.name),sub(p.count?'已答 '+answered(p)+' / '+total(p):p.note)),btn('继续',()=>go('paper/'+p.id))))
@@ -253,4 +233,4 @@ function route() {
   else home()
 }
 
-if (entry) { start(entry); entry='' }
+start()

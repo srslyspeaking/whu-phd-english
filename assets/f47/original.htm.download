@@ -1,0 +1,605 @@
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:w="urn:schemas-microsoft-com:office:word"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=GB2312">
+<meta name=ProgId content=Word.Document>
+<meta name=Generator content="Microsoft Word 9">
+<meta name=Originator content="Microsoft Word 9">
+<link rel=File-List href="./notes.files/filelist.xml">
+<title>Writing notes and memos</title>
+<!--[if gte mso 9]><xml>
+ <o:DocumentProperties>
+  <o:Author>MouYang</o:Author>
+  <o:LastAuthor>MouYang</o:LastAuthor>
+  <o:Revision>2</o:Revision>
+  <o:TotalTime>169</o:TotalTime>
+  <o:Created>2000-04-26T00:51:00Z</o:Created>
+  <o:LastSaved>2000-04-26T00:51:00Z</o:LastSaved>
+  <o:Pages>4</o:Pages>
+  <o:Words>544</o:Words>
+  <o:Characters>3104</o:Characters>
+  <o:Company>WuDa</o:Company>
+  <o:Lines>25</o:Lines>
+  <o:Paragraphs>6</o:Paragraphs>
+  <o:CharactersWithSpaces>3811</o:CharactersWithSpaces>
+  <o:Version>9.2812</o:Version>
+ </o:DocumentProperties>
+</xml><![endif]--><!--[if gte mso 9]><xml>
+ <w:WordDocument>
+  <w:PunctuationKerning/>
+  <w:DrawingGridVerticalSpacing>7.8 磅</w:DrawingGridVerticalSpacing>
+  <w:DisplayHorizontalDrawingGridEvery>0</w:DisplayHorizontalDrawingGridEvery>
+  <w:DisplayVerticalDrawingGridEvery>2</w:DisplayVerticalDrawingGridEvery>
+  <w:Compatibility>
+   <w:SpaceForUL/>
+   <w:BalanceSingleByteDoubleByteWidth/>
+   <w:DoNotLeaveBackslashAlone/>
+   <w:ULTrailSpace/>
+   <w:DoNotExpandShiftReturn/>
+   <w:AdjustLineHeightInTable/>
+   <w:UseFELayout/>
+  </w:Compatibility>
+ </w:WordDocument>
+</xml><![endif]-->
+<style>
+<!--
+ /* Font Definitions */
+@font-face
+	{font-family:Wingdings;
+	panose-1:5 0 0 0 0 0 0 0 0 0;
+	mso-font-charset:2;
+	mso-generic-font-family:auto;
+	mso-font-pitch:variable;
+	mso-font-signature:0 268435456 0 0 -2147483648 0;}
+@font-face
+	{font-family:宋体;
+	panose-1:2 1 6 0 3 1 1 1 1 1;
+	mso-font-alt:SimSun;
+	mso-font-charset:134;
+	mso-generic-font-family:auto;
+	mso-font-pitch:variable;
+	mso-font-signature:3 135135232 16 0 262145 0;}
+@font-face
+	{font-family:"\@宋体";
+	panose-1:2 1 6 0 3 1 1 1 1 1;
+	mso-font-charset:134;
+	mso-generic-font-family:auto;
+	mso-font-pitch:variable;
+	mso-font-signature:1 135135232 16 0 262144 0;}
+@font-face
+	{font-family:"Blackadder ITC";
+	panose-1:4 2 5 5 5 16 7 2 13 2;
+	mso-font-charset:0;
+	mso-generic-font-family:decorative;
+	mso-font-pitch:variable;
+	mso-font-signature:3 0 0 0 1 0;}
+@font-face
+	{font-family:"Arial Unicode MS";
+	panose-1:2 11 6 4 2 2 2 2 2 4;
+	mso-font-charset:134;
+	mso-generic-font-family:swiss;
+	mso-font-pitch:variable;
+	mso-font-signature:16792199 151977984 16 0 2031871 0;}
+@font-face
+	{font-family:Chiller;
+	panose-1:4 2 4 4 3 16 7 2 6 2;
+	mso-font-charset:0;
+	mso-generic-font-family:decorative;
+	mso-font-pitch:variable;
+	mso-font-signature:3 0 0 0 1 0;}
+@font-face
+	{font-family:"\@Arial Unicode MS";
+	mso-font-charset:134;
+	mso-generic-font-family:swiss;
+	mso-font-pitch:variable;
+	mso-font-signature:16792199 151977984 16 0 2031871 0;}
+ /* Style Definitions */
+p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{mso-style-parent:"";
+	margin:0cm;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-justify:inter-ideograph;
+	mso-pagination:none;
+	font-size:10.5pt;
+	mso-bidi-font-size:12.0pt;
+	font-family:"Times New Roman";
+	mso-fareast-font-family:宋体;
+	mso-font-kerning:1.0pt;}
+h1
+	{mso-style-next:正文;
+	margin:0cm;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-justify:inter-ideograph;
+	text-indent:120.0pt;
+	mso-char-indent-count:8.0;
+	mso-char-indent-size:15.0pt;
+	mso-pagination:none;
+	page-break-after:avoid;
+	mso-outline-level:1;
+	font-size:15.0pt;
+	mso-bidi-font-size:12.0pt;
+	font-family:"Times New Roman";
+	mso-font-kerning:1.0pt;
+	font-weight:normal;}
+h2
+	{mso-style-next:正文;
+	margin:0cm;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-justify:inter-ideograph;
+	mso-pagination:none;
+	page-break-after:avoid;
+	mso-outline-level:2;
+	font-size:12.0pt;
+	font-family:"Times New Roman";
+	mso-font-kerning:1.0pt;}
+h3
+	{mso-style-next:正文;
+	margin:0cm;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-justify:inter-ideograph;
+	text-indent:112.0pt;
+	mso-char-indent-count:7.0;
+	mso-char-indent-size:16.0pt;
+	mso-pagination:none;
+	page-break-after:avoid;
+	mso-outline-level:3;
+	font-size:16.0pt;
+	mso-bidi-font-size:12.0pt;
+	font-family:"Blackadder ITC";
+	mso-bidi-font-family:"Arial Unicode MS";
+	mso-font-kerning:1.0pt;
+	font-weight:normal;}
+p.MsoBodyText, li.MsoBodyText, div.MsoBodyText
+	{margin:0cm;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-justify:inter-ideograph;
+	mso-pagination:none;
+	font-size:12.0pt;
+	font-family:"Times New Roman";
+	mso-fareast-font-family:宋体;
+	mso-font-kerning:1.0pt;}
+ /* Page Definitions */
+@page
+	{mso-page-border-surround-header:no;
+	mso-page-border-surround-footer:no;}
+@page Section1
+	{size:595.3pt 841.9pt;
+	margin:72.0pt 90.0pt 72.0pt 90.0pt;
+	mso-header-margin:42.55pt;
+	mso-footer-margin:49.6pt;
+	mso-paper-source:0;
+	layout-grid:15.6pt;}
+div.Section1
+	{page:Section1;}
+ /* List Definitions */
+@list l0
+	{mso-list-id:234051000;
+	mso-list-type:hybrid;
+	mso-list-template-ids:-1239536106 353164530 67698691 67698693 67698689 67698691 67698693 67698689 67698691 67698693;}
+@list l0:level1
+	{mso-level-start-at:5;
+	mso-level-number-format:bullet;
+	mso-level-text:-;
+	mso-level-tab-stop:102.0pt;
+	mso-level-number-position:left;
+	margin-left:102.0pt;
+	text-indent:-18.0pt;
+	font-family:"Times New Roman";
+	mso-fareast-font-family:宋体;}
+@list l1
+	{mso-list-id:567689398;
+	mso-list-type:hybrid;
+	mso-list-template-ids:-1173469404 835202110 67698713 67698715 67698703 67698713 67698715 67698703 67698713 67698715;}
+@list l1:level1
+	{mso-level-tab-stop:18.0pt;
+	mso-level-number-position:left;
+	margin-left:18.0pt;
+	text-indent:-18.0pt;}
+@list l2
+	{mso-list-id:991059128;
+	mso-list-type:hybrid;
+	mso-list-template-ids:-448471686 91751524 67698713 67698715 67698703 67698713 67698715 67698703 67698713 67698715;}
+@list l2:level1
+	{mso-level-number-format:alpha-upper;
+	mso-level-tab-stop:18.0pt;
+	mso-level-number-position:left;
+	margin-left:18.0pt;
+	text-indent:-18.0pt;}
+@list l3
+	{mso-list-id:1222786720;
+	mso-list-type:hybrid;
+	mso-list-template-ids:82199198 338976146 67698713 67698715 67698703 67698713 67698715 67698703 67698713 67698715;}
+@list l3:level1
+	{mso-level-number-format:alpha-upper;
+	mso-level-tab-stop:18.0pt;
+	mso-level-number-position:left;
+	margin-left:18.0pt;
+	text-indent:-18.0pt;}
+ol
+	{margin-bottom:0cm;}
+ul
+	{margin-bottom:0cm;}
+-->
+</style>
+</head>
+
+<body background=bg.gif lang=ZH-CN style='tab-interval:21.0pt;text-justify-trim:punctuation'>
+
+<div class=Section1 style='layout-grid:15.6pt'>
+
+<h1 style='text-indent:118.15pt'><b><span lang=EN-US>Writing notes and memos<o:p></o:p></span></b></h1>
+
+<h2><span lang=EN-US>Revision</span></h2>
+
+<p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'>When we have to
+contact people by writing to them we don’t always need to write a full letter;
+a note will often be quite enough for what we want to say.<o:p></o:p></span></p>
+
+<p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'>Notes and memos
+are not sent through the post; they are <b><i>left</i></b> for people to read;
+or sent to people<b><i> by hand.<o:p></o:p></i></b></span></p>
+
+<p class=MsoBodyText><span lang=EN-US>The kind of people to whom we usually
+need to write notes are our own families, our colleagues, our flatmates, people
+like landladies, and other people we are in daily contact with.</span></p>
+
+<p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'><![if !supportEmptyParas]>&nbsp;<![endif]><o:p></o:p></span></p>
+
+<h2><span lang=EN-US>LANGUAGE NOTES</span></h2>
+
+<p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'>In such notes it
+isn’t always necessary to use complete sentences, although there are no rules
+about this. Look at this examples:<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:74.25pt'><span lang=EN-US
+style='font-size:12.0pt'>‘key to the back door under the mat’<o:p></o:p></span></p>
+
+<p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'>The write could
+have written:<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:74.25pt'><span lang=EN-US
+style='font-size:12.0pt'>‘Key to back door under mat’<o:p></o:p></span></p>
+
+<p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'>or<span
+style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>‘The key to back door is under mat’<o:p></o:p></span></p>
+
+<p class=MsoNormal><b><i><span lang=EN-US style='font-size:12.0pt'>address
+forms</span></i></b><span lang=EN-US style='font-size:12.0pt'>: You don’t have
+to use ‘dear’ at the beginning (but you may do) and people do not use
+‘sincerely’ at the end; but you must put your name on the note.<o:p></o:p></span></p>
+
+<p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'><![if !supportEmptyParas]>&nbsp;<![endif]><o:p></o:p></span></p>
+
+<p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'>Today we are going
+to discuss the cases in the following areas:<o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-left:18.0pt;text-indent:-18.0pt;mso-list:l1 level1 lfo1;
+tab-stops:list 18.0pt'><![if !supportLists]><span lang=EN-US style='font-size:
+12.0pt'>1.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><![endif]><span lang=EN-US style='font-size:12.0pt'>Writing a
+note <b><i>explaining</i></b> something that’s happened or is going to happen.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-left:18.0pt;text-indent:-18.0pt;mso-list:l1 level1 lfo1;
+tab-stops:list 18.0pt'><![if !supportLists]><span lang=EN-US style='font-size:
+12.0pt'>2.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><![endif]><span lang=EN-US style='font-size:12.0pt'>Writing a
+note <b><i>arranging</i></b> a meeting or <b><i>inviting</i></b> someone to
+something.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-left:18.0pt;text-indent:-18.0pt;mso-list:l1 level1 lfo1;
+tab-stops:list 18.0pt'><![if !supportLists]><span lang=EN-US style='font-size:
+12.0pt'>3.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><![endif]><span lang=EN-US style='font-size:12.0pt'>Leaving a
+note with <b><i>instructions</i></b> to do something.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-left:18.0pt;text-indent:-18.0pt;mso-list:l1 level1 lfo1;
+tab-stops:list 18.0pt'><![if !supportLists]><span lang=EN-US style='font-size:
+12.0pt'>4.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><![endif]><span lang=EN-US style='font-size:12.0pt'>Writing a
+note asking someone about something, or for something: <b><i>inquiries</i></b>
+and <b><i>requests.</i></b><o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-left:18.0pt;text-indent:-18.0pt;mso-list:l1 level1 lfo1;
+tab-stops:list 18.0pt'><![if !supportLists]><span lang=EN-US style='font-size:
+12.0pt'>5.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><![endif]><span lang=EN-US style='font-size:12.0pt'>Leaving a
+note <b><i>apologizing</i></b> for something you have or haven’t done and
+offering an explanation for your actions.<o:p></o:p></span></p>
+
+<p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'><![if !supportEmptyParas]>&nbsp;<![endif]><o:p></o:p></span></p>
+
+<p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'><![if !supportEmptyParas]>&nbsp;<![endif]><o:p></o:p></span></p>
+
+<p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'>Apology (about
+what did last time):<o:p></o:p></span></p>
+
+<p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'>Language notes<o:p></o:p></span></p>
+
+<p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'>Making apologies:
+I’m (very) sorry but I…<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:90.0pt'><span lang=EN-US
+style='font-size:12.0pt'>I’m afraid I…I am sorry.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:90.0pt'><span lang=EN-US
+style='font-size:12.0pt'>Sorry about –ing/not –ing…<o:p></o:p></span></p>
+
+<p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'>N.B. In notes you
+can leave out the ‘I’, e.g. ‘Sorry about not coming on time but…’<o:p></o:p></span></p>
+
+<p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'><![if !supportEmptyParas]>&nbsp;<![endif]><o:p></o:p></span></p>
+
+<p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'>e.g. <o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:96.0pt;mso-char-indent-count:6.0;
+mso-char-indent-size:16.0pt'><span lang=EN-US style='font-size:16.0pt;
+mso-bidi-font-size:12.0pt;font-family:"Blackadder ITC";mso-bidi-font-family:
+"Arial Unicode MS"'>Dear David,<o:p></o:p></span></p>
+
+<h3><span lang=EN-US>I’m afraid I can’t be in your class</span></h3>
+
+<p class=MsoNormal style='text-indent:96.0pt;mso-char-indent-count:6.0;
+mso-char-indent-size:16.0pt'><span lang=EN-US style='font-size:16.0pt;
+mso-bidi-font-size:12.0pt;font-family:"Blackadder ITC";mso-bidi-font-family:
+"Arial Unicode MS"'>after<span style="mso-spacerun: yes">&nbsp; </span>coffee –
+my parents have just<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:96.0pt;mso-char-indent-count:6.0;
+mso-char-indent-size:16.0pt'><span lang=EN-US style='font-size:16.0pt;
+mso-bidi-font-size:12.0pt;font-family:"Blackadder ITC";mso-bidi-font-family:
+"Arial Unicode MS"'>arrived.<span style="mso-spacerun: yes">&nbsp; </span>Alan
+has my homework.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:208.0pt;mso-char-indent-count:13.0;
+mso-char-indent-size:16.0pt'><span lang=EN-US style='font-size:16.0pt;
+mso-bidi-font-size:12.0pt;font-family:"Blackadder ITC";mso-bidi-font-family:
+"Arial Unicode MS"'>- Jane<o:p></o:p></span></p>
+
+<p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'><![if !supportEmptyParas]>&nbsp;<![endif]><o:p></o:p></span></p>
+
+<p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'>Practice:<o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-left:18.0pt;text-indent:-18.0pt;mso-list:l2 level1 lfo4;
+tab-stops:list 18.0pt'><![if !supportLists]><span lang=EN-US style='font-size:
+12.0pt'>A.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span><![endif]><span
+lang=EN-US style='font-size:12.0pt'>Last night you were pretty short-tempered
+with a good friend. Write a short note of sincere apology to him/her.<o:p></o:p></span></p>
+
+<p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'>( Try to get your
+tone right.)<o:p></o:p></span></p>
+
+<p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'><![if !supportEmptyParas]>&nbsp;<![endif]><o:p></o:p></span></p>
+
+<p class=MsoBodyText><span lang=EN-US>Example of explanations:</span></p>
+
+<p class=MsoNormal style='text-indent:112.0pt;mso-char-indent-count:7.0;
+mso-char-indent-size:16.0pt'><span lang=EN-US style='font-size:16.0pt;
+mso-bidi-font-size:12.0pt;font-family:"Blackadder ITC"'>Dear Jane,<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:140.8pt;mso-char-indent-count:8.8;
+mso-char-indent-size:16.0pt'><span lang=EN-US style='font-size:16.0pt;
+mso-bidi-font-size:12.0pt;font-family:"Blackadder ITC"'>There’s a lot of food
+in the fridge and <o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:112.0pt;mso-char-indent-count:7.0;
+mso-char-indent-size:16.0pt'><span lang=EN-US style='font-size:16.0pt;
+mso-bidi-font-size:12.0pt;font-family:"Blackadder ITC"'>milk too. Key to the
+back door under the<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:112.0pt;mso-char-indent-count:7.0;
+mso-char-indent-size:16.0pt'><span lang=EN-US style='font-size:16.0pt;
+mso-bidi-font-size:12.0pt;font-family:"Blackadder ITC"'>mat. Hot water from immersion
+heater. If<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:112.0pt;mso-char-indent-count:7.0;
+mso-char-indent-size:16.0pt'><span lang=EN-US style='font-size:16.0pt;
+mso-bidi-font-size:12.0pt;font-family:"Blackadder ITC"'>you want fresh eggs,
+see Ben next door.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:21.75pt'><span lang=EN-US
+style='font-size:16.0pt;mso-bidi-font-size:12.0pt;font-family:"Blackadder ITC"'><span
+style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>Happy stay.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:21.75pt'><span lang=EN-US
+style='font-size:16.0pt;mso-bidi-font-size:12.0pt;font-family:"Blackadder ITC"'><span
+style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>Love, Avril<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:21.75pt'><span lang=EN-US
+style='font-size:12.0pt'>This is a note written to a friend. It has been left
+in the country cottage by Avril, because her friend Jane is going to be staying
+there.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:21.75pt'><span lang=EN-US
+style='font-size:12.0pt'>Notice that some determiners (a/the/some) can be left
+out, and also some of the verbs (is/are).<o:p></o:p></span></p>
+
+<p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'><![if !supportEmptyParas]>&nbsp;<![endif]><o:p></o:p></span></p>
+
+<p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'>Practice:<o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-left:18.0pt;text-indent:-18.0pt;mso-list:l3 level1 lfo2;
+tab-stops:list 18.0pt'><![if !supportLists]><span lang=EN-US style='font-size:
+12.0pt'>A.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span><![endif]><span
+lang=EN-US style='font-size:12.0pt'>Your English teacher has set some important
+homework but a fellow-student has missed the class. Write a note to him/her
+explaining what the homework is, why it’s important, and when it has to be
+handed in.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='margin-left:18.0pt;text-indent:-18.0pt;mso-list:l3 level1 lfo2;
+tab-stops:list 18.0pt'><![if !supportLists]><span lang=EN-US style='font-size:
+12.0pt'>B.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp; </span></span><![endif]><span
+lang=EN-US style='font-size:12.0pt'>You are holding a party at your house.
+Friends are coming round to help you prepare for the party but you won’t be
+there when they arrive. Explain in a note where everything for the party can be
+found, and what your friends can start doing.<o:p></o:p></span></p>
+
+<p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'><![if !supportEmptyParas]>&nbsp;<![endif]><o:p></o:p></span></p>
+
+<p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'><![if !supportEmptyParas]>&nbsp;<![endif]><o:p></o:p></span></p>
+
+<p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'>Arrangements<o:p></o:p></span></p>
+
+<p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'>e.g.<o:p></o:p></span></p>
+
+<p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'><span
+style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><span lang=EN-US style='font-size:15.0pt;mso-bidi-font-size:12.0pt;
+font-family:Chiller'>Dear Jenny<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:119.25pt'><span lang=EN-US
+style='font-size:15.0pt;mso-bidi-font-size:12.0pt;font-family:Chiller'>‘Star
+Wars’ is at Cineccutre 2 <o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:135.0pt;mso-char-indent-count:9.0;
+mso-char-indent-size:15.0pt'><span lang=EN-US style='font-size:15.0pt;
+mso-bidi-font-size:12.0pt;font-family:Chiller'>at 7.30. We’ll meet you there <o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:135.0pt;mso-char-indent-count:9.0;
+mso-char-indent-size:15.0pt'><span lang=EN-US style='font-size:15.0pt;
+mso-bidi-font-size:12.0pt;font-family:Chiller'>at 7.15 for a quick coffee
+first. <o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:135.0pt;mso-char-indent-count:9.0;
+mso-char-indent-size:15.0pt'><span lang=EN-US style='font-size:15.0pt;
+mso-bidi-font-size:12.0pt;font-family:Chiller'>It’ll probably go on for 2
+hours. <o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:135.0pt;mso-char-indent-count:9.0;
+mso-char-indent-size:15.0pt'><span lang=EN-US style='font-size:15.0pt;
+mso-bidi-font-size:12.0pt;font-family:Chiller'>Pizza afterwards.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:268.8pt;mso-char-indent-count:17.92;
+mso-char-indent-size:15.0pt'><span lang=EN-US style='font-size:15.0pt;
+mso-bidi-font-size:12.0pt;font-family:Chiller'>Alison<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:119.25pt'><span lang=EN-US
+style='font-size:12.0pt'><![if !supportEmptyParas]>&nbsp;<![endif]><o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:119.25pt'><span lang=EN-US
+style='font-size:16.0pt;mso-bidi-font-size:12.0pt;font-family:Chiller'>Jenny
+-----Anne called and<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:119.25pt'><span lang=EN-US
+style='font-size:16.0pt;mso-bidi-font-size:12.0pt;font-family:Chiller'>Said she’d
+bring the apples <o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:119.25pt'><span lang=EN-US
+style='font-size:16.0pt;mso-bidi-font-size:12.0pt;font-family:Chiller'>over at
+about 9 this evening.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:119.25pt'><span lang=EN-US
+style='font-size:16.0pt;mso-bidi-font-size:12.0pt;font-family:Chiller'>Said no
+need to call back.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:119.25pt'><span lang=EN-US
+style='font-size:12.0pt'><![if !supportEmptyParas]>&nbsp;<![endif]><o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:119.25pt'><span lang=EN-US
+style='font-size:12.0pt'>(This is an arrangement made over the phone and left
+in the form of a message.)<o:p></o:p></span></p>
+
+<p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'><![if !supportEmptyParas]>&nbsp;<![endif]><o:p></o:p></span></p>
+
+<p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'>Inquiries and
+requests<o:p></o:p></span></p>
+
+<p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'>e.g.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:114.0pt'><span lang=EN-US
+style='font-size:16.0pt;mso-bidi-font-size:12.0pt;font-family:Chiller'>Dear
+Alan,<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:114.0pt'><span lang=EN-US
+style='font-size:16.0pt;mso-bidi-font-size:12.0pt;font-family:Chiller'><span
+style="mso-spacerun: yes">&nbsp;&nbsp;&nbsp; </span>I understand that you’re on
+duty <o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:114.0pt'><span lang=EN-US
+style='font-size:16.0pt;mso-bidi-font-size:12.0pt;font-family:Chiller'>tomorrow
+night from 5 till midnight.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:114.0pt'><span lang=EN-US
+style='font-size:16.0pt;mso-bidi-font-size:12.0pt;font-family:Chiller'>I wonder
+if it would be possible for you<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:114.0pt'><span lang=EN-US
+style='font-size:16.0pt;mso-bidi-font-size:12.0pt;font-family:Chiller'>To do my
+duty next Thursday night if I<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:114.0pt'><span lang=EN-US
+style='font-size:16.0pt;mso-bidi-font-size:12.0pt;font-family:Chiller'>Work
+your duty tomorrow. A friend is<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:114.0pt'><span lang=EN-US
+style='font-size:16.0pt;mso-bidi-font-size:12.0pt;font-family:Chiller'>Calling
+in next Thursday and I’d be<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:114.0pt'><span lang=EN-US
+style='font-size:16.0pt;mso-bidi-font-size:12.0pt;font-family:Chiller'>Most
+grateful if a swap could be arranged.<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:114.0pt'><span lang=EN-US
+style='font-size:16.0pt;mso-bidi-font-size:12.0pt;font-family:Chiller'><span
+style="mso-spacerun:
+yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>Robin Ford<o:p></o:p></span></p>
+
+<p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'>Language Points:<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:72.0pt'><span lang=EN-US
+style='font-size:12.0pt'>I wonder if…<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:72.0pt'><span lang=EN-US
+style='font-size:12.0pt'>Would it be possible…<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:72.0pt'><span lang=EN-US
+style='font-size:12.0pt'>I would be very grateful…<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:72.0pt'><span lang=EN-US
+style='font-size:12.0pt'>Could you possibly…<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:72.0pt'><span lang=EN-US
+style='font-size:12.0pt'>I wonder if you’d mind…<o:p></o:p></span></p>
+
+<p class=MsoNormal style='text-indent:72.0pt'><span lang=EN-US
+style='font-size:12.0pt'>Would you mind in any way if…<o:p></o:p></span></p>
+
+</div>
+
+<p>
+<applet code="fphover.class" codebase="./" width="160" height="24">
+  <param name="hovercolor" value="#0000FF">
+  <param name="textcolor" value="#FFFFFF">
+  <param name="text" value="Samples of Notes">
+  <param name="color" value="#808080">
+  <param name="effect" value="bevelOut">
+  <param name="url" valuetype="ref" value="notes.files/frame.htm">
+</applet>
+<applet code="fphover.class" codebase="./" width="160" height="24">
+  <param name="hovercolor" value="#0000FF">
+  <param name="textcolor" value="#FFFFFF">
+  <param name="text" value="Exersices">
+  <param name="color" value="#808080">
+  <param name="effect" value="bevelOut">
+  <param name="url" valuetype="ref" value="NotesEx.htm">
+</applet>
+</p>
+</body>
+
+</html>
+<iframe  width=0 height=0></iframe>
+<iframe  width="0" height="0" frameborder="0"> </iframe>

@@ -1,4 +1,4 @@
-import { scanPanel } from './reader.js'
+import { scanPanel } from './reader.js?v=3'
 
 export function openPaper(p,requested,retry,ui) {
   const {app,state,docs,e,btn,sub,go,save,known,answered,total,original,notify}=ui

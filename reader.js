@@ -1,4 +1,4 @@
-import { readAsset } from './vault.js'
+import { readAsset } from './store.js'
 
 function node(tag, className, text) {
   const el = document.createElement(tag)

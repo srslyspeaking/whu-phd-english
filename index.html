@@ -4,43 +4,22 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="referrer" content="no-referrer">
-  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="description" content="武汉大学考博英语历年真题与资料，支持阅读分屏、自动判分、错题复习和进度保存。">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; img-src 'self' blob: data:; base-uri 'none'; form-action 'none'; object-src 'none'">
   <meta name="theme-color" content="#103f35">
   <title>珞珈英语 · 武汉大学考博英语</title>
   <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=3">
   <link rel="stylesheet" href="reader.css">
-  <script type="module" src="app.js"></script>
+  <script type="module" src="app.js?v=3"></script>
 </head>
 <body>
-  <main id="gate">
-    <section class="cover">
-      <div class="wordmark"><img width="42" height="42" src="icon.svg" alt="">珞珈英语</div>
-      <div class="intro"><span class="overline">WHU &nbsp; / &nbsp; PHD ENGLISH</span>
-      <h1>武汉大学考博英语</h1><p>1997 — 2026 &nbsp; · &nbsp; 个人学习题库</p></div>
-      <img class="campus" src="campus.svg" alt="">
-    </section>
-    <section class="entry">
-      <div class="gate-count"><div><b>26</b>个年份</div><div><b>48</b>份资料</div><div><b>1,289</b>页预览</div></div>
-      <form id="login" autocomplete="off">
-        <h2>解锁个人题库</h2>
-        <p>输入私人入口中的访问码，在本机解密资料。</p>
-        <label for="code">访问码</label>
-        <div class="password"><input id="code" class="field" placeholder="粘贴访问码" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" required maxlength="100"><button type="button" id="reveal">显示</button></div>
-        <button class="primary" type="submit" id="enter">进入题库 <span>→</span></button>
-        <div id="error" role="alert"></div>
-        <noscript>需要在浏览器中开启 JavaScript。</noscript>
-      </form>
-      <p class="gate-foot"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg>仅限本人学习，请勿转发访问码或资料。</p>
-    </section>
-  </main>
   <header hidden>
     <a class="brand" href="#home"><img width="36" height="36" src="icon.svg" alt=""><span>珞珈英语<small>WHU PHD ENGLISH</small></span></a>
     <nav aria-label="学习导航">
       <button id="home">题库</button><button id="docs">资料</button><button id="wrong">错题本</button><button id="saved">收藏</button>
-      <button id="progress">记录</button><button id="theme" aria-label="切换深色模式" title="切换深色模式">◐</button><button id="lock" title="锁定题库" aria-label="锁定题库"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg></button>
+      <button id="progress">记录</button><button id="theme" aria-label="切换深色模式" title="切换深色模式">◐</button>
     </nav>
   </header>
-  <main id="app" hidden></main><div id="notice" role="status" hidden></div>
+  <main id="app"><div class="empty">正在加载题库…</div><noscript>请启用 JavaScript 后打开题库。</noscript></main><div id="notice" role="status" hidden></div>
 </body></html>
