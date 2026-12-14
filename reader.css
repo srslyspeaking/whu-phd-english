@@ -1,0 +1,194 @@
+.readpanel.scan-reader {
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.scan-reader > .panelhead,
+.scan-reader .scan-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.scan-reader > .panelhead {
+  flex: 0 0 auto;
+  padding: 7px 10px;
+}
+
+.scan-reader .scan-label {
+  flex: 1;
+  min-width: 0;
+  padding-left: 4px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+  font-size: 14px;
+}
+
+.scan-reader .panelhead button,
+.scan-reader .scan-picker {
+  box-sizing: border-box;
+  min-height: 34px;
+  min-width: 34px;
+  height: 34px;
+  padding: 0 6px;
+  border-radius: 8px;
+  line-height: 1;
+  font-weight: 500;
+  font-size: 20px;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.scan-reader .panelhead .scan-scale,
+.scan-reader .panelhead .scan-mode,
+.scan-reader .panelhead .scan-fold,
+.scan-reader .scan-picker {
+  font-size: 13px;
+}
+
+.scan-reader .panelhead .scan-scale {
+  border-color: transparent;
+  min-width: 48px;
+  padding-inline: 3px;
+}
+
+.scan-reader .scan-picker {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-width: 84px;
+  color: var(--primary);
+  background: var(--soft);
+}
+
+.scan-reader .scan-picker::after {
+  content: '';
+  width: 5px;
+  height: 5px;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: translateY(-2px) rotate(45deg);
+}
+
+.scan-reader .scan-picker:focus-within {
+  outline: 2px solid var(--primary);
+  outline-offset: 1px;
+}
+
+.scan-reader .scan-picker select {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  padding: 0;
+  font-size: 16px;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.scan-reader .panelhead button[hidden],
+.scan-reader.collapsed .scan-controls,
+.scan-reader.collapsed > .scroll {
+  display: none;
+}
+
+.scan-reader.collapsed .scan-fold {
+  display: inline-flex;
+}
+
+.scan-reader > .scroll {
+  flex: 1 1 0;
+  height: auto;
+  min-height: 0;
+  min-width: 0;
+  overflow: auto;
+  overflow-anchor: none;
+  overscroll-behavior: contain;
+  background: var(--bg);
+}
+
+.scan-reader .scan-track {
+  position: relative;
+  width: 100%;
+  margin-inline: auto;
+}
+
+.scan-reader .scan-sheet {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1.414;
+  overflow: hidden;
+}
+
+.scan-reader .scan-sheet + .scan-sheet {
+  margin-top: 9px;
+}
+
+.scan-reader .scan-sheet .scan {
+  display: block;
+  height: 100%;
+  width: 100%;
+  background: white;
+  border: none;
+}
+
+.scan-reader .scan-status {
+  position: sticky;
+  left: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 16px;
+  font-size: 13px;
+}
+
+.scan-reader .scan-status button {
+  min-height: 34px;
+  padding: 5px 8px;
+}
+
+@container (max-width: 485px) {
+  .scan-reader:not(.collapsed) .scan-label {
+    display: none;
+  }
+  .scan-reader > .panelhead {
+    padding: 5px 4px;
+  }
+}
+
+@container (max-width: 395px) {
+  .scan-reader .panelhead .scan-scale {
+    display: none;
+  }
+}
+
+@container (max-width: 350px) {
+  .scan-reader > .panelhead,
+  .scan-reader .scan-controls {
+    gap: 2px;
+  }
+  .scan-reader .panelhead button {
+    min-width: 30px;
+    padding-inline: 4px;
+  }
+  .scan-reader .scan-picker {
+    min-width: 74px;
+    font-size: 12px;
+    padding-inline: 3px;
+  }
+  .scan-reader .panelhead .scan-fold,
+  .scan-reader .panelhead .scan-mode {
+    font-size: 12px;
+  }
+}
